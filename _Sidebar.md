@@ -1,3 +1,8 @@
+Welcome!
+
+
+
+
 ### Shortcuts
 
 * [Discord Developer Portal](https://discordapp.com/developers/docs/)
