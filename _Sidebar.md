@@ -1,9 +1,10 @@
-Welcome!
+Welcome to sandplate's documentation! Or where it will eventually be, at least.
 
+### Table Of Contents
 
+- [Resources](https://github.com/06000208/sandplate/wiki/Resources)
 
-
-### Shortcuts
+### Bookmarks
 
 * [Discord Developer Portal](https://discordapp.com/developers/docs/)
 
