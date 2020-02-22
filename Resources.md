@@ -70,4 +70,4 @@ Now compare that page to the twitter docs' page for [twitter ids](https://develo
 
 You could see this as a critique of the discord.js docs and an area they could improve in, but they do serve their purpose very well once you understand what they are- It's not necessarily the doc's responsiblity to provide explainations or guide it's readers, it's meant to be referenced what things are in a literal way.
 
-Ultimately, google and research are your best friends.
+Ultimately, if you have a goal to work towards- Something you want to make, for example- You'll be able to work towards it leveraging the power of documentation, google, and research.
