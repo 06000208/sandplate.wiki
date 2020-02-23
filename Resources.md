@@ -54,21 +54,29 @@ From a beginner's perspective, documentation can be very difficult to understand
 
 sandplate's documentation (the other pages on this wiki) attempts to explain things both on a conceptual level (what something is, what it's used for and accomplishes) and the literal side of things (how it's implemented and used in code). This approach was chosen in an attempt to merge the subcategories of documentation together into one consistently explainatory and easily used/referenced wiki.
 
-Generally speaking, the three types of documentation are: tutorials/guides, explanations/examples, and technical references.
+Generally speaking, the three types of documentation are
 
-The vast majority of documentation falls under technical references rather than the previous two, and often they don't include any of the former either.
+- Tutorials / Guides
 
-The [discord.js docs](https://discord.js.org/#/docs/main/stable/general/welcome) is a decent technical reference and crucial to knowing how to use discord.js and learning it, but it isn't a tutorial or guide, for example. There's no aim or direction, it doesn't go over the concepts themselves, it only covers the very literal internals.
+- Explanations / Examples
+
+- Technical References
+
+The vast majority of documentation falls under technical reference, rather than the previous two, and sometimes it won't include any of the others either.
+
+The [discord.js docs](https://discord.js.org/#/docs/main/stable/general/welcome) is a decent technical reference, and it's crucial to knowing how to use discord.js and learning it, but it isn't a tutorial or guide.
+
+It doesn't go over the concepts themselves, or cover practical usage scenarios, it only covers the very literal internals.
 
 A good example is the topic of discord ids. Users, individual messages, discord guilds, and countless other things in discord all are assigned a numerical [ID number](https://en.wikipedia.org/wiki/Identifier) to represent and reference it.
 
 On the discord.js docs, you may see the word Snowflake used to describe the Type of something, in blue hyperlink fashion to the equivalent page: [Snowflake](https://discord.js.org/#/docs/main/stable/typedef/Snowflake)
 
-You might not understand anything at all on that page, and I don't expect you to. That's actually the discord.js doc's page for discord ids, dispite it not using the term Id at all.
+You might not understand anything at all on that page, and I don't expect you to. That's actually the discord.js doc's page for discord ids, dispite it not using the term id at all.
 
-Now compare that page to the twitter docs' page for [twitter ids](https://developer.twitter.com/en/docs/basics/twitter-ids)
+Now compare that page to the twitter docs' page for [twitter ids](https://developer.twitter.com/en/docs/basics/twitter-ids), or the [discord developer docs section](https://discordapp.com/developers/docs/reference#snowflakes) for them...
 
-You could see this as a critique of the discord.js docs and an area they could improve in, but they do serve their purpose very well once you understand what they are- It's not necessarily the doc's responsiblity to provide explainations or guide it's readers, it's meant to be referenced what things are in a literal way.
+You could see this as a critique of the discord.js docs and an area they could improve in, but they do serve their purpose very well once you understand what they are- It's not necessarily their responsiblity to provide explainations or guide it's readers, it's meant to be referenced what things are in a literal way. Twitter and Discord's documentation just covers discord ids in more detail
 
 Ultimately, if you have a goal to work towards- Something you want to make, for example- You'll be able to work towards it leveraging the power of documentation, google, and research.
 
