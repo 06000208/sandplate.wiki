@@ -1,4 +1,4 @@
-If you followed a link to this page regarding knowledge of javascript or programming, or learning either, direct your attention down to the "Learning Javascript" section and read down on this page from there :)
+If you followed a link to this page regarding knowledge of JavaScript or programming, or learning either, direct your attention down to the "Learning JavaScript" section and read down on this page from there :)
 
 # Resources
 
@@ -26,13 +26,13 @@ Sandplate's documentation is of course [this wiki itself](https://github.com/060
 
 * [Documentation](https://nodejs.org/dist/latest-v12.x/docs/api/) for node.js v12.14.1
 
-### Javascript
+### JavaScript
 
 * [MDN Developer Docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript), full language documentation 
 
-# Learning Javascript
+# Learning JavaScript
 
-While you can make a discord bot with little javascript and programming knowledge, trying to do that without attempting to understand the language will be an uphill battle. So, I implore you dear reader, to attempt some of the below resources and learn a bit more about it!
+While you can make a discord bot with little JavaScript and programming knowledge, trying to do that without attempting to understand the language will be an uphill battle. So, I implore you dear reader, to attempt some of the below resources and learn a bit more about it!
 
 * [Interactive Tutorials](https://www.learn-js.org/)'s interactive JavaScript tutorial
 * [Nodeschool](https://nodeschool.io/), for both JavaScript and Node.js lessons
@@ -42,9 +42,9 @@ While you can make a discord bot with little javascript and programming knowledg
 
 If not, that's okay: Everyone learns differently.
 
-I, for one, didn't really take to the online resources for learning javascript. I had to learn by doing, I found I could really learn how to code If had something I wanted to do with it, something I wanted to create.
+I, for one, didn't really take to the online resources for learning JavaScript. I had to learn by doing, I found I could really learn how to code if had something I wanted to do with it, something I wanted to create.
 
-For me and javascript, that was getting into discord bots, so with all that said, who am I to discourage you? Instead, I'm going to try and point you in the right direction!
+For me and JavaScript, that was getting into discord bots, so with all that said, who am I to discourage you? Instead, I'm going to try and point you in the right direction!
 
 In my experience, to actually write code, you have to genuinely understand what you're working with. It's all just knowledge- Having a problem, or trying to accomplish a task, the first step is to geniunely understand what the problem is or what you're trying to accomplish.
 
@@ -54,7 +54,7 @@ From a beginner's perspective, documentation can be very difficult to understand
 
 sandplate's documentation (the other pages on this wiki) attempts to explain things both on a conceptual level (what something is, what it's used for and accomplishes) and the literal side of things (how it's implemented and used in code). This approach was chosen in an attempt to merge the subcategories of documentation together into one consistently explainatory and easily used/referenced wiki.
 
-Generally speaking, the three types of documentation are
+Generally speaking, the three types of documentation are:
 
 - Tutorials / Guides
 
