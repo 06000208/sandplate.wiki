@@ -8,7 +8,9 @@ Sandplate's documentation is of course [this wiki itself](https://github.com/060
 
 ### [Discord](https://discordapp.com/)
 
-* [Discord Developer Portal/Docs](https://discordapp.com/developers/docs/)
+* [Discord Developer Portal & Documentation](https://discordapp.com/developers/docs/)
+
+* [Discord Application Portal](https://discordapp.com/developers/applications)
 
 * The [Community Resources](https://discordapp.com/developers/docs/topics/community-resources) page on discord developer docs
 
