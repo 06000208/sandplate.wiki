@@ -7,8 +7,6 @@ Work In Progress
 - [Home](https://github.com/06000208/sandplate/wiki)
 - [Resources](https://github.com/06000208/sandplate/wiki/Resources)
 
-  Test
-
 ### Resources
 
 - [Discord Docs](https://discordapp.com/developers/docs/)
