@@ -7,7 +7,7 @@ Work In Progress
 - [Home](https://github.com/06000208/sandplate/wiki)
 - [Resources](https://github.com/06000208/sandplate/wiki/Resources)
 
-### Bookmarks
+### Resources
 
 - [Discord Docs](https://discordapp.com/developers/docs/)
 - [Discord App Panel](https://discordapp.com/developers/applications)
