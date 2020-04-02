@@ -18,15 +18,17 @@ Sandplate's documentation is of course [this wiki itself](https://github.com/060
 
 ### [Discord.js](https://discord.js.org/)
 
-* [Documentation](https://discord.js.org/#/docs/main/stable/general/welcome) for discord.js v11.5
+* [Documentation](https://discord.js.org/#/docs/main/stable/general/welcome) for the main library (stable branch)
 
 * [discordjs.guide](https://discordjs.guide), A modern and in depth guide for discord.js
 
-* [an idiot's guide](https://anidiots.guide/), An older discord.js guide with historic importance, surpassed by discordjs.guide
+* [an idiot's guide](https://anidiots.guide/), An older and outdated guide for discord.js guide, superseded by discordjs.guide
 
 ### [Node.js](https://nodejs.org/en/)
 
-* [Documentation](https://nodejs.org/dist/latest-v12.x/docs/api/) for node.js v12.14.1
+* [Documentation](https://nodejs.org/dist/latest-v12.x/docs/api/) for v12.x (Long Term Support)
+
+* [Documentation](https://nodejs.org/dist/latest-v13.x/docs/api/) for v13.x (Latest Features)
 
 ### JavaScript
 
@@ -54,9 +56,9 @@ Essentially, understanding *what* something is along with *how* and *why* it wor
 
 From a beginner's perspective, documentation can be very difficult to understand, but it's existence is invaluable to you, both now and later on if you continue.
 
-sandplate's documentation (the other pages on this wiki) attempts to explain things both on a conceptual level (what something is, what it's used for and accomplishes) and the literal side of things (how it's implemented and used in code). This approach was chosen in an attempt to merge the subcategories of documentation together into one consistently explainatory and easily used/referenced wiki.
+sandplate's documentation (the other pages on this wiki) attempts to explain things both on a conceptual level (what something is, what it's used for and accomplishes) and the literal side of things (how it's implemented and used in code). This approach was chosen in an attempt to be 
 
-Generally speaking, the three types of documentation are:
+Generally speaking, you'll encounter three types of documentation:
 
 - Tutorials / Guides
 
@@ -64,7 +66,7 @@ Generally speaking, the three types of documentation are:
 
 - Technical References
 
-The vast majority of documentation falls under technical reference, rather than the previous two, and sometimes it won't include any of the others either.
+The vast majority of documentation falls under technical reference, rather than the previous two. Like 
 
 The [discord.js docs](https://discord.js.org/#/docs/main/stable/general/welcome) is a decent technical reference, and it's crucial to knowing how to use discord.js and learning it, but it isn't a tutorial or guide.
 
@@ -78,7 +80,7 @@ You might not understand anything at all on that page, and I don't expect you to
 
 Now compare that page to the twitter docs' page for [twitter ids](https://developer.twitter.com/en/docs/basics/twitter-ids), or the [discord developer docs section](https://discordapp.com/developers/docs/reference#snowflakes) for them...
 
-You could see this as a critique of the discord.js docs and an area they could improve in, but they do serve their purpose very well once you understand what they are- It's not necessarily their responsiblity to provide explainations or guide it's readers, it's meant to be referenced what things are in a literal way. Twitter and Discord's documentation just covers discord ids in more detail
+You could see this as a critique of the discord.js docs and an area they could improve in, but It's not- They do serve their purpose very well once you understand what they are, It's not necessarily their responsiblity to provide explainations or guide It's readers, It's meant to be referenced for what things are in the literal way. Twitter and Discord's documentation just cover the topic of discord ids from a different perspective.
 
 Ultimately, if you have a goal to work towards- Something you want to make, for example- You'll be able to work towards it leveraging the power of documentation, google, and research.
 
