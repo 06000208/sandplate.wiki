@@ -39,10 +39,13 @@ Sandplate's documentation is of course [this wiki itself](https://github.com/060
 While you can make a discord bot with little JavaScript and programming knowledge, trying to do that without attempting to understand the language will be an uphill battle. So, I implore you dear reader, to attempt some of the below resources and learn a bit more about it!
 
 * [Interactive Tutorials](https://www.learn-js.org/)'s interactive JavaScript tutorial
-* [Nodeschool](https://nodeschool.io/), for both JavaScript and Node.js lessons
 * [Eloquent JavaScript](http://eloquentjavascript.net/), a free online book
 * [MDN Developer Docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript)'s [guide](https://developer.mozilla.org/en-US/docs/Web/JavaScript/guide) and full language overview
+https://vanillajsprojects.com/
+* [Learn Javascript](https://learnjavascript.online)'s interactive JavaScript course
 * [CodeCademy](https://www.codecademy.com/learn/introduction-to-javascript)'s interactive JavaScript course
+* [Nodeschool](https://nodeschool.io/), for JavaScript and Node.js lessons
+* [Vanilla JS Projects](https://vanillajsprojects.com/), a collection of JavaScript Project Ideas
 
 If not, that's okay: Everyone learns differently.
 
