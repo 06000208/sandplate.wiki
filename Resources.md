@@ -14,21 +14,21 @@ Sandplate's documentation is of course [this wiki itself](https://github.com/060
 
 * The [Community Resources](https://discordapp.com/developers/docs/topics/community-resources) page on discord developer docs
 
-* [Discohook](https://discohook.jaylineko.com/), an embed and message generator which can be used to generate JSON data of embeds (and thus can be used directly with discord.js). Primarly for sending messages through webhooks, though!
+* [Discohook](https://discohook.jaylineko.com/), an embed and message generator which can be used to generate JSON data of embeds. Primarly for sending messages through webhooks, though!
 
 ### [Discord.js](https://discord.js.org/)
 
-* [Documentation](https://discord.js.org/#/docs/main/stable/general/welcome) for the main library (stable branch)
+* [Documentation](https://discord.js.org/#/docs/main/stable/general/welcome) for the main library, stable branch
 
 * [discordjs.guide](https://discordjs.guide), A modern and in depth guide for discord.js
 
-* [an idiot's guide](https://anidiots.guide/), An older and outdated guide for discord.js guide, superseded by discordjs.guide
+* [an idiot's guide](https://anidiots.guide/), An older and outdated guide for discord.js guide, entirely superseded by discordjs.guide
 
 ### [Node.js](https://nodejs.org/en/)
 
 * [Documentation](https://nodejs.org/dist/latest-v12.x/docs/api/) for v12.x (Long Term Support)
 
-* [Documentation](https://nodejs.org/dist/latest-v13.x/docs/api/) for v13.x (Latest Features)
+* [Documentation](https://nodejs.org/dist/latest/docs/api/) for latest branch
 
 ### JavaScript
 
@@ -46,17 +46,17 @@ While you can make a discord bot with little JavaScript and programming knowledg
 
 If not, that's okay: Everyone learns differently.
 
-I, for one, didn't really take to the online resources for learning JavaScript. I had to learn by doing, I found I could really learn how to code if had something I wanted to do with it, something I wanted to create.
+I, for one, didn't really take to the online resources for learning JavaScript. I had to learn by doing, I found I only had the attention span for learning if had something I wanted to do with it, something I wanted to create.
 
-For me and JavaScript, that was getting into discord bots, so with all that said, who am I to discourage you? Instead, I'm going to try and point you in the right direction!
+For me and JavaScript, that was getting into discord bots, so with that said, who am I to discourage you? Instead, I'm going to try and point you in the right direction!
 
-In my experience, to actually write code, you have to genuinely understand what you're working with. It's all just knowledge- Having a problem, or trying to accomplish a task, the first step is to geniunely understand what the problem is or what you're trying to accomplish.
+In my experience, to actually write code, you have to genuinely understand what you're working with. It's all just knowledge- Having a problem, or trying to accomplish a task, the first step is to genuinely understand what the problem is or what you're trying to accomplish.
 
-Essentially, understanding *what* something is along with *how* and *why* it works key to grasping, learning, and knowing it, and by extension, the ability to *use* it. This makes documentation your best friend!
+Essentially, understanding *what* something is along with *how* and *why* it works is key to grasping, learning, and knowing it, and by extension, the ability to *use* it. This makes documentation your best friend!
 
 From a beginner's perspective, documentation can be very difficult to understand, but it's existence is invaluable to you, both now and later on if you continue.
 
-sandplate's documentation (the other pages on this wiki) attempts to explain things both on a conceptual level (what something is, what it's used for and accomplishes) and the literal side of things (how it's implemented and used in code). This approach was chosen in an attempt to be 
+sandplate's documentation (the other pages on this wiki) attempts to explain things both on a conceptual level (what something is, what it's used for and accomplishes) and the literal side of things (how it's implemented and used in code)
 
 Generally speaking, you'll encounter three types of documentation:
 
@@ -66,7 +66,7 @@ Generally speaking, you'll encounter three types of documentation:
 
 - Technical References
 
-The vast majority of documentation falls under technical reference, rather than the previous two. Like 
+The vast majority of documentation falls under technical reference, rather than the previous two.
 
 The [discord.js docs](https://discord.js.org/#/docs/main/stable/general/welcome) is a decent technical reference, and it's crucial to knowing how to use discord.js and learning it, but it isn't a tutorial or guide.
 
