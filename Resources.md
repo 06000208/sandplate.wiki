@@ -52,7 +52,7 @@ For me and JavaScript, that was getting into discord bots, so who am I to discou
 
 In my experience, to actually write code you need to genuinely understand two things:
 
-* What you're working with- Whether that's the programming language itself, or a module like discord.js
+* What you're working with- Whether that's the programming language itself, or a module like discord.js, or both
 * What you're trying to do- What you're putting in effort to make, the desired "end result"
 
 It's all just knowledge, having a problem or trying to accomplish a task, the first step to solving it is understanding what you're using and what you're trying to.
