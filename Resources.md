@@ -14,7 +14,7 @@ Sandplate's documentation is of course [this wiki itself](https://github.com/060
 
 * The [Community Resources](https://discordapp.com/developers/docs/topics/community-resources) page on discord developer docs
 
-* [Discohook](https://discohook.jaylineko.com/), an embed and message generator which can be used to generate JSON data of embeds. Primarly for sending messages through webhooks, though!
+* [Discohook](https://discohook.jaylineko.com/), an embed and message generator which can be used to generate JSON data of embeds. Primarily for sending messages through webhooks, though!
 
 ### [Discord.js](https://discord.js.org/)
 
@@ -46,43 +46,46 @@ While you can make a discord bot with little JavaScript and programming knowledg
 
 If not, that's okay: Everyone learns differently.
 
-I, for one, didn't really take to the online resources for learning JavaScript. I had to learn by doing, I found I only had the attention span for learning if had something I wanted to do with it, something I wanted to create.
+I for one, didn't really take to the online resources for learning JavaScript. I had to learn by doing, I found I only had the attention span for learning if had something I wanted to do with it, something I wanted to create.
 
-For me and JavaScript, that was getting into discord bots, so with that said, who am I to discourage you? Instead, I'm going to try and point you in the right direction!
+For me and JavaScript, that was getting into discord bots, so who am I to discourage you? Instead, I'm going to try and point you in the right direction!
 
-In my experience, to actually write code, you have to genuinely understand what you're working with. It's all just knowledge- Having a problem, or trying to accomplish a task, the first step is to genuinely understand what the problem is or what you're trying to accomplish.
+In my experience, to actually write code you need to genuinely understand two things:
+
+* What you're working with- Whether that's the programming language itself, or a module like discord.js
+* What you're trying to do- What you're putting in effort to make, the desired "end result"
+
+It's all just knowledge, having a problem or trying to accomplish a task, the first step to solving it is understanding what you're using and what you're trying to.
 
 Essentially, understanding *what* something is along with *how* and *why* it works is key to grasping, learning, and knowing it, and by extension, the ability to *use* it. This makes documentation your best friend!
 
 From a beginner's perspective, documentation can be very difficult to understand, but it's existence is invaluable to you, both now and later on if you continue.
 
-sandplate's documentation (the other pages on this wiki) attempts to explain things both on a conceptual level (what something is, what it's used for and accomplishes) and the literal side of things (how it's implemented and used in code)
+Sandplate's documentation (the other pages on this wiki) attempts to explain things both on a conceptual level (what something is, what it's used for and accomplishes) and the literal side of things (how it's implemented and used in code)
 
 Generally speaking, you'll encounter three types of documentation:
 
-- Tutorials / Guides
-
-- Explanations / Examples
-
-- Technical References
+* Tutorials / Guides
+* Explanations / Examples
+* Technical References
 
 The vast majority of documentation falls under technical reference, rather than the previous two.
 
-The [discord.js docs](https://discord.js.org/#/docs/main/stable/general/welcome) is a decent technical reference, and it's crucial to knowing how to use discord.js and learning it, but it isn't a tutorial or guide.
+The [discord.js docs](https://discord.js.org/#/docs/main/stable/general/welcome) is a decent technical reference, and it's crucial to knowing how to use discord.js and learning it, but it isn't a tutorial or guide- it doesn't go over or explain the concepts themselves, it only covers internals on a literal level.
 
-It doesn't go over the concepts themselves, or cover practical usage scenarios, it only covers the very literal internals.
-
-A good example is the topic of discord ids. Users, individual messages, discord guilds, and countless other things in discord all are assigned a numerical [ID number](https://en.wikipedia.org/wiki/Identifier) to represent and reference it.
+A good example and comparison to show this is the topic of discord ids. Users, individual messages, discord guilds, and countless other things in discord all are assigned a numerical [ID number](https://en.wikipedia.org/wiki/Identifier) to represent and reference it.
 
 On the discord.js docs, you may see the word Snowflake used to describe the Type of something, in blue hyperlink fashion to the equivalent page: [Snowflake](https://discord.js.org/#/docs/main/stable/typedef/Snowflake)
 
-You might not understand anything at all on that page, and I don't expect you to. That's actually the discord.js doc's page for discord ids, dispite it not using the term id at all.
+You might not understand anything at all on that page, and I don't expect you to. That's actually the discord.js doc's page for discord ids, despite it not using the term id or identifier at all.
 
-Now compare that page to the twitter docs' page for [twitter ids](https://developer.twitter.com/en/docs/basics/twitter-ids), or the [discord developer docs section](https://discordapp.com/developers/docs/reference#snowflakes) for them...
+Now compare that page to the twitter docs' page for [twitter ids](https://developer.twitter.com/en/docs/basics/twitter-ids), or the [discord developer docs section](https://discordapp.com/developers/docs/reference#snowflakes) for them.
 
-You could see this as a critique of the discord.js docs and an area they could improve in, but It's not- They do serve their purpose very well once you understand what they are, It's not necessarily their responsiblity to provide explainations or guide It's readers, It's meant to be referenced for what things are in the literal way. Twitter and Discord's documentation just cover the topic of discord ids from a different perspective.
+You could see this as a critique of the discord.js docs, but it's not- They do serve their purpose very well once you understand what they are, it's not necessarily their responsibility to provide explanations or guide it's readers, they're just meant to be referenced for what things are and what things exist in a literal way.
 
-Ultimately, if you have a goal to work towards- Something you want to make, for example- You'll be able to work towards it leveraging the power of documentation, google, and research.
+Conversely, Twitter and Discord's documentation covers the topic of discord ids from a different perspective.
+
+Ultimately, if you have a goal to work towards- Something you want to make, for example- You'll be able to work towards it leveraging the power of documentation, google, and research, as long as you take the time to try and understand what you you're working with and what you're working towards.
 
 If you've read through all of that, then I hope you carry on and succeed in your goals. :)
 
