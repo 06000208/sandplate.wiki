@@ -37,4 +37,4 @@ Sandplate's [changelog](CHANGELOG.md) file is more helpful at the moment.
 - Extract zip to the location of your choice and open a command prompt in the folder
 - Run `npm install` to install npm modules
 - If you don't have a discord bot, follow [this guide](https://discordjs.guide/preparations/setting-up-a-bot-application.html).
-- If you're on windows, you can use `run.bat` script. Otherwise, use `node index.js` in your command prompt. First time run will generate your `./data/config.json` file, if you want your first time run login too you can do `node index.js token` with "token" being your discord bot token.
+- If you're on windows, you can use `run.bat` script. Otherwise, use `node index.js` in your command prompt. First time run will generate your `./data/config.json` file, if you want your first time run to login you can do `node index.js token` with "token" being your discord bot token.
