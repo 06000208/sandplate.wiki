@@ -1,1 +1,40 @@
-Welcome to sandplate's documentation! Or where it will eventually be, at least.
+Welcome to sandplate's documentation, or at least what currently exists of it.
+
+Sandplate's [changelog](CHANGELOG.md) file is more helpful at the moment.
+
+# Table Of Contents
+
+- [Home](https://github.com/06000208/sandplate/wiki)
+- [Resources](https://github.com/06000208/sandplate/wiki/Resources)
+
+### Specifications
+
+- [Command Module](https://github.com/06000208/sandplate/wiki)
+- [Event Module](https://github.com/06000208/sandplate/wiki)
+
+### Resources / Tools
+
+- [Discord Docs](https://discordapp.com/developers/docs/)
+- [Discord App Panel](https://discordapp.com/developers/applications)
+- [`discord.js` Docs](https://discord.js.org/#/docs/main/stable/general/welcome)
+- [`discord.js` Guide](https://discordjs.guide)
+- [`node.js` v12.x Docs](https://nodejs.org/dist/latest-v12.x/docs/api/)
+- [MDN Developer Docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
+- [Discohook](https://discohook.jaylineko.com/)
+
+### Planned Pages
+
+- Client
+- Discord IDs
+- Handlers
+- Prefixes
+- Best Practices For Bots
+
+# Quick Install
+
+- Install [Node.js](https://nodejs.org/en/) version 12.0.0 or higher for your system of choice
+- [Download stable](https://github.com/06000208/sandplate/archive/master.zip) (This link downloads a .zip file)
+- Extract zip to the location of your choice and open a command prompt in the folder
+- Run `npm install` to install npm modules
+- If you don't have a discord bot, follow [this guide](https://discordjs.guide/preparations/setting-up-a-bot-application.html).
+- If you're on windows, you can use `run.bat` script. Otherwise, use `node index.js` in your command prompt. First time run will generate your `./data/config.json` file, if you want your first time run login too you can do `node index.js token` with "token" being your discord bot token.
