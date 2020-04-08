@@ -1,4 +1,4 @@
-Table Of Contents
+# Table Of Contents
 
 - [Home](https://github.com/06000208/sandplate/wiki)
 - [Resources](https://github.com/06000208/sandplate/wiki/Resources)
@@ -6,7 +6,7 @@ Table Of Contents
 ### Specifications
 
 - [Command Module](https://github.com/06000208/sandplate/wiki)
-- [Event Module Spec](https://github.com/06000208/sandplate/wiki)
+- [Event Module](https://github.com/06000208/sandplate/wiki)
 
 ### Resources / Tools
 
@@ -20,7 +20,8 @@ Table Of Contents
 
 ### Planned Pages
 
-- Discord IDs/Snowflakes
-- Command/Event Handlers
+- Client
+- Discord IDs
+- Handlers
 - Prefixes
 - Best Practices For Bots
