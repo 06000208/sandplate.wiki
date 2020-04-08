@@ -1,14 +1,14 @@
-## Table Of Contents
+### Table Of Contents
 
 - [Home](https://github.com/06000208/sandplate/wiki)
 - [Resources](https://github.com/06000208/sandplate/wiki/Resources)
 
-### Specifications
+**Specifications**
 
 - [Command Module](https://github.com/06000208/sandplate/wiki)
 - [Event Module](https://github.com/06000208/sandplate/wiki)
 
-### Resources / Tools
+**Resources / Tools**
 
 - [Discord Docs](https://discordapp.com/developers/docs/)
 - [Discord App Panel](https://discordapp.com/developers/applications)
@@ -18,7 +18,7 @@
 - [MDN Developer Docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
 - [Discohook](https://discohook.jaylineko.com/)
 
-### Planned Pages
+**Planned Pages**
 
 - Client
 - Discord IDs
