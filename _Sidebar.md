@@ -1,12 +1,19 @@
 ### Table Of Contents
 
+- [Readme](https://github.com/06000208/sandplate#readme)
 - [Home](https://github.com/06000208/sandplate/wiki)
+- [Contributing](https://github.com/06000208/sandplate/blob/master/CONTRIBUTING.md)
+- [Changelog](https://github.com/06000208/sandplate/blob/master/CHANGELOG.md)
 - [Resources](https://github.com/06000208/sandplate/wiki/Resources)
 
 **Specifications**
 
 - [Command Module](https://github.com/06000208/sandplate/wiki/Command-Module)
 - [Event Module](https://github.com/06000208/sandplate/wiki/Event-Module)
+
+**Technical Reference**
+
+- [Handlers](https://github.com/06000208/sandplate/wiki/Handlers)
 
 **Resources / Tools**
 
@@ -21,7 +28,9 @@
 **Planned Pages**
 
 - Client
+- Commands
+- Config
+- Events
 - Discord IDs
-- Handlers
 - Prefixes
 - Best Practices For Bots
