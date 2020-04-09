@@ -1,4 +1,4 @@
-This page is used to store the data used to easily recreate the markdown [labels](https://github.com/06000208/sandplate/labels) table by using [plaintexttools.github.io](https://plaintexttools.github.io)'s [plain text table](https://plaintexttools.github.io/plain-text-table/) tool and copy paste. However, it won't generate a markdown header, so do that manually.
+This page is used to store the data used to easily recreate the markdown [labels](https://github.com/06000208/sandplate/labels) table by using plain text tool's [plain text table tool](https://plaintexttools.github.io/plain-text-table/) and copy paste. However, it won't generate a markdown header, so do that manually.
 
 Tool settings:
 
