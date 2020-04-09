@@ -44,6 +44,6 @@ So, I highly suggest you try to attempt some of the below resources before doing
 - [CodeCademy](https://www.codecademy.com/learn/introduction-to-javascript)'s interactive JavaScript course
 - [Nodeschool](https://nodeschool.io/), for JavaScript and Node.js lessons
 
-And for discord.js / discord bots:
+And afterwards, for discord.js / discord bots:
 
 - [discordjs.guide](https://discordjs.guide), A modern and in depth guide for discord.js
