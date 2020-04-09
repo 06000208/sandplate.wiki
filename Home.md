@@ -33,7 +33,7 @@ Sandplate's [changelog](https://github.com/06000208/sandplate/blob/master/CHANGE
 # Quick Install
 
 - Install [Node.js](https://nodejs.org/en/) version 12.0.0 or higher for your system of choice
-- [Download stable](https://github.com/06000208/sandplate/archive/master.zip) (This link downloads a .zip file)
+- [Download stable](https://github.com/06000208/sandplate/archive/master.zip) (This link downloads a `.zip` file)
 - Extract zip to the location of your choice and open a command prompt in the folder
 - Run `npm install` to install npm modules
 - If you don't have a discord bot, follow [this guide](https://discordjs.guide/preparations/setting-up-a-bot-application.html).
