@@ -1,4 +1,4 @@
-Welcome to sandplate's documentation, or at least what currently exists of it.
+Welcome to sandplate's documentation- Or rather, where it will be in the future.
 
 Sandplate's [changelog](https://github.com/06000208/sandplate/blob/master/CHANGELOG.md) file is more helpful at the moment.
 
@@ -9,15 +9,6 @@ Sandplate's [changelog](https://github.com/06000208/sandplate/blob/master/CHANGE
 - [Contributing](https://github.com/06000208/sandplate/blob/master/CONTRIBUTING.md)
 - [Changelog](https://github.com/06000208/sandplate/blob/master/CHANGELOG.md)
 - [Resources](https://github.com/06000208/sandplate/wiki/Resources)
-
-**Specifications**
-
-- [Command Module](https://github.com/06000208/sandplate/wiki/Command-Module)
-- [Event Module](https://github.com/06000208/sandplate/wiki/Event-Module)
-
-**Technical Reference**
-
-- [Handlers](https://github.com/06000208/sandplate/wiki/Handlers)
 
 **Resources / Tools**
 
@@ -31,10 +22,21 @@ Sandplate's [changelog](https://github.com/06000208/sandplate/blob/master/CHANGE
 
 **Planned Pages**
 
-- Client
+Specification
+
+- Command Module 
+- Event Module
 - Config
-- Commands
+
+Technical Reference
+
+- Client
+- Handlers
+
+Concepts
+
 - Events
+- Commands
 - Discord IDs
 - Prefixes
 - Best Practices For Bots
