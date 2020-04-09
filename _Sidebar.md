@@ -5,8 +5,8 @@
 
 **Specifications**
 
-- [Command Module](https://github.com/06000208/sandplate/wiki)
-- [Event Module](https://github.com/06000208/sandplate/wiki)
+- [Command Module](https://github.com/06000208/sandplate/wiki/Command-Module)
+- [Event Module](https://github.com/06000208/sandplate/wiki/Event-Module)
 
 **Resources / Tools**
 
