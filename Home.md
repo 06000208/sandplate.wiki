@@ -1,6 +1,6 @@
 Welcome to sandplate's documentation- Or rather, where it will be in the future.
 
-Sandplate's [changelog](https://github.com/06000208/sandplate/blob/master/CHANGELOG.md) file is more helpful at the moment.
+Sandplate's [changelog](https://github.com/06000208/sandplate/blob/master/CHANGELOG.md) file is where you should look at the moment.
 
 # Table Of Contents
 
