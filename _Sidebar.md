@@ -4,6 +4,7 @@
 - [Home](https://github.com/06000208/sandplate/wiki)
 - [Contributing](https://github.com/06000208/sandplate/blob/master/CONTRIBUTING.md)
 - [Changelog](https://github.com/06000208/sandplate/blob/master/CHANGELOG.md)
+- [Install](https://github.com/06000208/sandplate/wiki/Install)
 - [Resources](https://github.com/06000208/sandplate/wiki/Resources)
 
 **Resources / Tools**
