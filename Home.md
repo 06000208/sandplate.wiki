@@ -4,6 +4,10 @@
 - [Contributing](https://github.com/06000208/sandplate/blob/master/CONTRIBUTING.md)
 - [Resources](https://github.com/06000208/sandplate/wiki/Resources)
 
+**Pages**
+
+- [Log Module Usage](https://github.com/06000208/sandplate/wiki/Log-Module-Usage)
+
 **Resources / Tools**
 
 - [Discord Docs](https://discordapp.com/developers/docs/)
