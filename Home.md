@@ -1,6 +1,4 @@
-Welcome!
-
-# Table Of Contents
+## Table Of Contents
 
 - [Readme](https://github.com/06000208/sandplate#readme)
 - [Home](https://github.com/06000208/sandplate/wiki)
