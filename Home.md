@@ -1,6 +1,4 @@
-Welcome to sandplate's documentation- Or rather, where it will be in the future.
-
-Sandplate's [changelog](https://github.com/06000208/sandplate/blob/master/CHANGELOG.md) file is where you should look at the moment.
+Welcome!
 
 # Table Of Contents
 
@@ -8,7 +6,6 @@ Sandplate's [changelog](https://github.com/06000208/sandplate/blob/master/CHANGE
 - [Home](https://github.com/06000208/sandplate/wiki)
 - [Contributing](https://github.com/06000208/sandplate/blob/master/CONTRIBUTING.md)
 - [Changelog](https://github.com/06000208/sandplate/blob/master/CHANGELOG.md)
-- [Install](https://github.com/06000208/sandplate/wiki/Install)
 - [Resources](https://github.com/06000208/sandplate/wiki/Resources)
 
 **Resources / Tools**
@@ -20,24 +17,3 @@ Sandplate's [changelog](https://github.com/06000208/sandplate/blob/master/CHANGE
 - [`node.js` v12.x Docs](https://nodejs.org/dist/latest-v12.x/docs/api/)
 - [MDN Developer Docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
 - [Discohook](https://discohook.jaylineko.com/)
-
-**Planned Pages**
-
-Specification
-
-- Command Module 
-- Event Module
-- Config
-
-Technical Reference
-
-- Client
-- Handlers
-
-Concepts
-
-- Events
-- Commands
-- Discord IDs
-- Prefixes
-- Best Practices For Bots
