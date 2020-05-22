@@ -1,3 +1,4 @@
+### Table Of Contents
 
 - [Readme](https://github.com/06000208/sandplate#readme)
 - [Contributing](https://github.com/06000208/sandplate/blob/master/CONTRIBUTING.md)
