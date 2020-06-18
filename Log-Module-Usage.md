@@ -10,7 +10,7 @@ log.warn("example");
 log.info("example");
 log.debug("example");
 log.trace("example");
-log("example"); // Will have a timestamp like the others but no label
+log("example"); // Alias for log.info
 
 // Strings
 log.info("qwerty", "asdf", "123");
