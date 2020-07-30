@@ -16,7 +16,7 @@ Relevant resources, documentation, and guides can be found linked here.
 
 - [Documentation](https://discord.js.org/#/docs/main/stable/general/welcome) for the main library, stable branch
 
-- [discordjs.guide](https://discordjs.guide), A modern and in depth guide for discord.js
+- [discordjs.guide](https://discordjs.guide), a modern and in depth guide for discord.js
 
 ### [Node.js](https://nodejs.org/en/)
 
@@ -44,4 +44,4 @@ So, I highly suggest you try to attempt some of the below resources before doing
 
 And afterwards, for discord.js / discord bots:
 
-- [discordjs.guide](https://discordjs.guide), A modern and in depth guide for discord.js
+- [discordjs.guide](https://discordjs.guide), a modern and in depth guide for discord.js
