@@ -18,8 +18,6 @@ Relevant resources, documentation, and guides can be found linked here.
 
 - [discordjs.guide](https://discordjs.guide), A modern and in depth guide for discord.js
 
-- [an idiot's guide](https://anidiots.guide/), An older guide for discord.js
-
 ### [Node.js](https://nodejs.org/en/)
 
 - [Documentation](https://nodejs.org/dist/latest-v12.x/docs/api/) for v12.x (Long Term Support)
