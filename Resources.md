@@ -10,7 +10,7 @@ Relevant resources, documentation, and guides can be found linked here.
 
 - The [Community Resources](https://discordapp.com/developers/docs/topics/community-resources) page on discord developer docs
 
-- [Discohook](https://discohook.jaylineko.com/), an embed and message generator which can be used to generate JSON data of embeds. Primarily for sending messages through webhooks, though!
+- [Discohook](https://discohook.jaylineko.com/), an embed and message generator which can be used to generate JSON data for embeds. Primarily for sending messages through webhooks, though!
 
 ### [Discord.js](https://discord.js.org/)
 
