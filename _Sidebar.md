@@ -16,4 +16,4 @@
 - [`discord.js` Guide](https://discordjs.guide)
 - [`node.js` v12.x Docs](https://nodejs.org/dist/latest-v12.x/docs/api/)
 - [MDN Developer Docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
-- [Discohook](https://discohook.jaylineko.com/)
+- [Discohook](https://discohook.org/)
