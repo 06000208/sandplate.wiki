@@ -16,6 +16,8 @@ Relevant resources, documentation, and guides can be found linked here.
 
 - [Documentation](https://discord.js.org/#/docs/main/stable/general/welcome) for the main library, stable branch
 
+- [Documentation](https://discord.js.org/#/docs/collection/master/class/Collection) for @discordjs/collection
+
 - [discordjs.guide](https://discordjs.guide), a modern and in depth guide for discord.js
 
 ### [Node.js](https://nodejs.org/en/)
