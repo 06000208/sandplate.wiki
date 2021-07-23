@@ -20,7 +20,7 @@ Relevant resources, documentation, and guides can be found linked here.
 
 ### [Node.js](https://nodejs.org/en/)
 
-- [Documentation](https://nodejs.org/dist/latest-v12.x/docs/api/) for v12.x (Long Term Support)
+- [Documentation](https://nodejs.org/dist/latest-v14.x/docs/api/) for v14.x (Long Term Support)
 
 - [Documentation](https://nodejs.org/dist/latest/docs/api/) for latest branch
 
